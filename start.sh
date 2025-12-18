@@ -11,4 +11,4 @@ echo "🚀 Starting Label Studio..."
 echo "📁 Data directory: $(pwd)/data"
 echo ""
 
-label-studio start --data-dir ./data
+label-studio start --data-dir ./data -p 3060
